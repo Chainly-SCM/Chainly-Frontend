@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="screenshots/Chainly.png" alt="Chainly Logo" width="180"/>
+</p>
+
+
 # Chainly - Supply Chain Management Platform
 
 Chainly is an AI-powered Supply Chain Management platform designed to help manufacturers optimize operations, improve product quality, and make smarter production decisions using modern technologies such as Computer Vision, Digital Twin simulation, and Demand Forecasting.
@@ -229,6 +234,10 @@ npm install
 ```bash
 ng serve
 ```
+
+<p align="center">
+  <img src="screenshots/Logo.png" alt="Chainly Logo" width="180"/>
+</p>
 
 The application will run on:
 
